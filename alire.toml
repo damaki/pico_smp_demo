@@ -1,0 +1,20 @@
+name = "pico_smp_demo"
+description = ""
+version = "0.1.0-dev"
+
+authors = ["Daniel King"]
+maintainers = ["Daniel King <damaki.gh@gmail.com>"]
+maintainers-logins = ["damaki"]
+licenses = "MIT OR Apache-2.0 WITH LLVM-exception"
+website = ""
+tags = []
+
+executables = ["pico_smp_demo"]
+
+[[depends-on]]
+rp2040_hal = "^2.5.0"
+pico_bsp = "^2.2.0"
+
+[configuration.values]
+rp2040_hal.Use_Startup = false
+rp2040_hal.Interrupts = "bb_runtimes"
