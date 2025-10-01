@@ -36,7 +36,7 @@ package body Blinky is
 
       procedure Toggle is
       begin
-         Current_Status := False;
+         Current_Status := not Current_Status;
          Status_Changed := True;
       end Toggle;
 
