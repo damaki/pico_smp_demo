@@ -12,9 +12,12 @@ tags = []
 executables = ["pico_smp_demo"]
 
 [[depends-on]]
-rp2040_hal = "^2.5.0"
+rp2040_hal = "^2.6.0"
 pico_bsp = "^2.2.0"
+light_tasking_rp2040 = "*"
 
 [configuration.values]
 rp2040_hal.Use_Startup = false
 rp2040_hal.Interrupts = "bb_runtimes"
+light_tasking_rp2040.Max_CPUs = 2
+light_tasking_rp2040.Board = "rpi_pico"
